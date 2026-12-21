@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+tests/
+sources/
+data/NER_data/
+data/data_manifest.json
+runs/
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pk

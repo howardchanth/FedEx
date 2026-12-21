@@ -1,0 +1,19 @@
+---
+# Backbone: allenai/OLMo-2-0425-1B-Instruct
+# pinned revision 48d788eca847d4d7548f375ad03d3c9312f6139e (local HF cache refs/main points to it; see README).
+model_name: hugging_face_causal_lm_allenai/OLMo-2-0425-1B-Instruct
+batch_size: 2
+epoch: 3
+learning_rate: 2e-4
+model_kwargs:
+  finetune_config:
+    r: 16
+    lora_alpha: 64
+  finetune_modules:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+  load_in_4bit: false
+  use_gradient_checkpointing: false
+  attn_implementation: eager

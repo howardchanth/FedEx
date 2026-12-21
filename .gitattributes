@@ -1,0 +1,2 @@
+# Keep the prompts byte-exact (CRLF line endings): tokenization of every training and evaluation example depends on them.
+prompt/*.txt -text

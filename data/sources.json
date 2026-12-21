@@ -1,0 +1,35 @@
+{
+ "note": "Pinned public corpus files used to build the three training sites and the held-out site. No dataset-repository code is executed. Download with scripts/download_sources.py; every file is checked against its sha256.",
+ "sites": {
+  "medmentions": {
+   "repo": "geraldamasi/medmentions-ner",
+   "revision": "8d9655b001ae36c0e80d3a355e9220b7eee06e55",
+   "files": {
+    "train": {"path": "data/train-00000-of-00001.parquet", "sha256": "9914f84fbd928a6bb606cca43fb55ce1ea48c870fba95c876a1659fb5b9abcfb"},
+    "validation": {"path": "data/validation-00000-of-00001.parquet", "sha256": "cc1c4d895ee6f3cec8b1345b7cedcd088145ce007ad7d57018f7385790f0aeda"},
+    "test": {"path": "data/test-00000-of-00001.parquet", "sha256": "98393996d83c233920058bb851b0549c14152514fe1efd166d3f9d6e0138e232"}
+   }
+  },
+  "bc5cdr": {
+   "repo": "tner/bc5cdr",
+   "revision": "f68cdc7db924369241e7868656f583072acd4e90",
+   "files": {
+    "train": {"path": "dataset/train.json", "sha256": "62fe247960ff1b4270cb71500fb99748aab371c2dce0ef5b048fc44cb0f82ec8"},
+    "validation": {"path": "dataset/valid.json", "sha256": "d74d511b8708c645c51e98bfd3f191d54ec83a601b3c5dde84a25ad4363f7d8e"},
+    "test": {"path": "dataset/test.json", "sha256": "20a04588b1a67c65203df698709a4384e15dac1597aa1cfb52365e7d0d6708b5"}
+   }
+  },
+  "jnlpba": {
+   "repo": "commanderstrife/jnlpba",
+   "revision": "6d7d0e843d195bae3df7338b261551080ed395f2",
+   "archives": {
+    "train": {"url": "https://www.nactem.ac.uk/GENIA/current/Shared-tasks/JNLPBA/Train/Genia4ERtraining.tar.gz", "sha256": "425689a68128b4ebc4f6a968eb0d3123f54481945de14ff139265beee65119e9"},
+    "test": {"url": "https://www.nactem.ac.uk/GENIA/current/Shared-tasks/JNLPBA/Evaluation/Genia4ERtest.tar.gz", "sha256": "f85c3dad6890300ff312fab5e66253767cb2040bd780959b3bb830f03a4b6a12"}
+   }
+  }
+ },
+ "model": {
+  "repo": "allenai/OLMo-2-0425-1B-Instruct",
+  "revision": "48d788eca847d4d7548f375ad03d3c9312f6139e"
+ }
+}

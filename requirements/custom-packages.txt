@@ -1,0 +1,11 @@
+# The custom libraries the original runs used, at the exact upstream commits their wheels were built from
+# (pip wheel --no-deps from these GitHub archives). Their own metadata points the cross-dependencies at @main, so install
+# them WITHOUT dependency resolution, after requirements-lock.txt:
+#   pip install --no-deps --no-build-isolation -r requirements/custom-packages.txt
+distributed_learning_simulation @ https://github.com/cyyever/distributed_learning_simulation_lib/archive/cf83b5945fe8eb80c97f112af48658e6e7df73fa.zip
+cyy_torch_toolbox @ https://github.com/cyyever/torch_toolbox/archive/7a96bc0ee0da3afc6ab5bb31fa79d9a01e9fa902.zip
+cyy_huggingface_toolbox @ https://github.com/cyyever/huggingface_toolbox/archive/5af49d7076e11fdda1628303834710e62563ecd9.zip
+cyy_naive_lib @ https://github.com/cyyever/naive_python_lib/archive/f8a6a5be89c2dac52d9e5d459c508fec47b27e61.zip
+cyy_preprocessing_pipeline @ https://github.com/cyyever/preprocessing_pipeline/archive/aced70822db67e3d532b6cda29acd5a3da68a721.zip
+cyy_torch_algorithm @ https://github.com/cyyever/torch_algorithm/archive/d09097c94cc35cf60c5597086997594979215658.zip
+cyy_torch_text @ https://github.com/cyyever/torch_text/archive/7b8fc29224bd93bd3981ef7e20587e3a268911cc.zip
